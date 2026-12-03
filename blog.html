@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan Blog</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <style>
+        /* Only using this block for font families since Bootstrap doesn't have a serif display class */
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="font-sans" style="background-color: #fcf9f2;">
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="container py-5">
+        <div class="row g-5 align-items-center">
+            
+            <!-- Left: Text & Search -->
+            <div class="col-lg-6">
+                <!-- Blog Badge -->
+                <div class="d-inline-flex align-items-center text-success bg-success bg-opacity-10 rounded-pill px-3 py-1 mb-4 border border-success border-opacity-25">
+                    <i class="bi bi-pencil-square me-2"></i>
+                    <span class="fw-bold text-uppercase" style="font-size: 0.75rem; letter-spacing: 1px;">NutriPlan Blog</span>
+                </div>
+
+                <!-- Headings -->
+                <h1 class="display-3 fw-bold mb-3 text-dark font-serif" style="letter-spacing: -1px; line-height: 1.1;">
+                    Healthy khana,<br>
+                    <span style="color: #1a8754;">asaan zubaan mein.</span>
+                </h1>
+                
+                <p class="fs-5 text-secondary mb-4 pe-lg-5 lh-base">
+                    Desi tips, meal ideas aur science — har haftay naya article. Bina dieting ke drama, bina mushkil lafzon ke.
+                </p>
+
+                <!-- Search Bar -->
+                <div class="position-relative mb-4" style="max-width: 450px;">
+                    <input type="text" class="form-control form-control-lg rounded-pill border-2 py-3 ps-4 pe-5" placeholder="Search: oats, protein, roti...">
+                    <button class="btn text-white rounded-pill position-absolute top-50 end-0 translate-middle-y me-2 px-4 fw-medium" style="background-color: #0f2e22;">
+                        Search
+                    </button>
+                </div>
+
+                <!-- Filter Pills -->
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                    <button class="btn text-white rounded-pill px-3 py-1 fw-medium" style="background-color: #0f2e22; font-size: 0.85rem;">Sab</button>
+                    <button class="btn bg-white border text-secondary rounded-pill px-3 py-1 fw-medium" style="font-size: 0.85rem;">Nashta</button>
+                    <button class="btn bg-white border text-secondary rounded-pill px-3 py-1 fw-medium" style="font-size: 0.85rem;">Lunch/Dinner</button>
+                    <button class="btn bg-white border text-secondary rounded-pill px-3 py-1 fw-medium" style="font-size: 0.85rem;">Budget/Cost</button>
+                    <button class="btn bg-white border text-secondary rounded-pill px-3 py-1 fw-medium" style="font-size: 0.85rem;">Protein</button>
+                    <button class="btn bg-white border text-secondary rounded-pill px-3 py-1 fw-medium" style="font-size: 0.85rem;">Meal Prep</button>
+                </div>
+
+                <p class="text-secondary fw-medium small">6 articles milay</p>
+            </div>
+
+            <!-- Right: Image Card -->
+            <div class="col-lg-6">
+                <div class="position-relative rounded-5 overflow-hidden shadow-sm">
+                    <!-- Main Image -->
+                    <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?q=80&w=800&auto=format&fit=crop" class="w-100 object-fit-cover" alt="Green Smoothie" style="height: 400px;">
+                    
+                    <!-- Top Right Badge -->
+                    <div class="position-absolute top-0 end-0 m-3">
+                        <span class="badge rounded-pill px-3 py-2 fw-bold text-dark shadow-sm" style="background-color: #fbb034;">Har haftay naya</span>
+                    </div>
+
+                    <!-- Bottom Overlay Card -->
+                    <div class="position-absolute bottom-0 start-0 m-3 bg-white rounded-4 p-3 shadow d-flex align-items-center gap-3" style="max-width: 300px;">
+                        <!-- Icon -->
+                        <div class="rounded-circle d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; background-color: #e8f5e9;">
+                            <i class="bi bi-cup-straw text-success" style="font-size: 1rem;"></i>
+                        </div>
+                        <!-- Text -->
+                        <div class="lh-sm">
+                            <p class="mb-1 fw-bold text-dark" style="font-size: 0.75rem;">Khaali pet nahi, smart start</p>
+                            <p class="mb-0 text-secondary" style="font-size: 0.7rem;">Green Smoothie • 240 kcal • 4 min read</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FEATURED ARTICLE SECTION ================= -->
+    <section class="container pb-5">
+        <div class="bg-white rounded-5 shadow-sm border overflow-hidden">
+            <div class="row g-0">
+                
+                <!-- Left: Image -->
+                <div class="col-lg-6 position-relative">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1000&auto=format&fit=crop" class="w-100 h-100 object-fit-cover" alt="Meal Prep" style="min-height: 400px;">
+                    
+                    <!-- Featured Badge -->
+                    <div class="position-absolute top-0 start-0 m-4">
+                        <span class="badge rounded-pill px-3 py-2 fw-bold text-dark shadow-sm" style="background-color: #fbb034;">
+                            <i class="bi bi-star-fill me-1"></i> Featured
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-center position-relative">
+                    
+                    <!-- Meta Tags -->
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <span class="text-success fw-bold text-uppercase" style="font-size: 0.75rem; letter-spacing: 0.5px;">Desi Tips</span>
+                        <span class="text-secondary" style="font-size: 0.75rem;">•</span>
+                        <span class="text-secondary d-flex align-items-center gap-1" style="font-size: 0.75rem;">
+                            <i class="bi bi-clock"></i> 8 min read
+                        </span>
+                        <span class="text-secondary" style="font-size: 0.75rem;">•</span>
+                        <span class="text-secondary d-flex align-items-center gap-1" style="font-size: 0.75rem;">
+                            <i class="bi bi-fire"></i> 520 kcal / meal
+                        </span>
+                    </div>
+
+                    <!-- Title (Faded text effect mimicking image) -->
+                    <h2 class="display-6 fw-bold mb-3 font-serif" style="color: #e0e0e0; letter-spacing: -0.5px;">
+                        1 Hafta Meal Prep: Sunday ko 1 ghanta, poora hafta asaan
+                    </h2>
+
+                    <!-- Description -->
+                    <p class="text-secondary mb-4 lh-base">
+                        Sunday ki ek smart hour aap ko ze "aaj kya pakayen?" wale stress ko khatam kar sakti hai. Daal, chicken, sabzi aur chawal — sab ready, bas assemble karna hai.
+                    </p>
+
+                    <!-- Author Footer -->
+                    <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top">
+                        <div class="d-flex align-items-center gap-2">
+                            <!-- Author Avatar -->
+                            <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 35px; height: 35px; font-size: 0.8rem;">
+                                AK
+                            </div>
+                            <!-- Author Info -->
+                            <div class="lh-sm">
+                                <p class="mb-0 fw-bold text-dark" style="font-size: 0.8rem;">Ayesha Khan</p>
+                                <p class="mb-0 text-secondary" style="font-size: 0.7rem;">1 Dec 2025 • NutriPlan Editor</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Read Button -->
+                        <a href="#" class="btn text-white fw-medium rounded-pill px-3 py-2 d-flex align-items-center gap-1" style="background-color: #1a8754; font-size: 0.8rem;">
+                            Read Full Article <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section class="container py-5">
+        
+        <!-- Header -->
+        <div class="row mb-5 align-items-end">
+            <div class="col-md-8">
+                <span class="text-success fw-bold text-uppercase d-block mb-1" style="font-size: 0.75rem; letter-spacing: 1.5px;">Fresh from the Kitchen</span>
+                <h2 class="display-5 fw-bold text-white mb-0" style="letter-spacing: -0.5px;">Latest Articles</h2>
+            </div>
+            <div class="col-md-4 mt-3 mt-md-0">
+                <p class="text-white opacity-50 small mb-0 lh-base">
+                    Har article desi kitchen ko samajh kar likha gaya hai — practical, sasta aur tasty.
+                </p>
+            </div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="row g-4">
+            
+            <!-- Card 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="bg-white rounded-4 overflow-hidden h-100 d-flex flex-column shadow-sm">
+                    <!-- Image & Top Badges -->
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1517673400267-0251440c45dc?q=80&w=600&auto=format&fit=crop" class="w-100 object-fit-cover" alt="Nashta" style="height: 220px;">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-white text-dark rounded-pill px-3 py-1 shadow-sm fw-bold" style="font-size: 0.7rem;">Nashta</span>
+                        </div>
+                        <div class="position-absolute bottom-0 end-0 m-3">
+                            <span class="badge text-white rounded-pill px-2 py-1" style="background-color: rgba(0,0,0,0.6); font-size: 0.7rem;">
+                                <i class="bi bi-fire text-warning"></i> 380 kcal
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <!-- Content -->
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <!-- Faded Title (Matching image style) -->
+                        <h5 class="fw-bold mb-2" style="color: #d1e7dd;">Desi Nashta Healthy Kaise Banayein</h5>
+                        <p class="text-secondary small mb-4 lh-base flex-grow-1">
+                            Paratha chhoray baghair bhi nashta light ho sakta hai. Oats, dahi, anday aur phal — desi taste, smart portions.
+                        </p>
+                        
+                        <!-- Footer -->
+                        <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="bg-warning bg-opacity-25 text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.7rem;">
+                                    MS
+                                </div>
+                                <div class="text-secondary lh-sm" style="font-size: 0.7rem;">
+                                    <i class="bi bi-calendar3"></i> 28 Nov 2025 <span class="mx-1">•</span> 5 min read
+                                </div>
+                            </div>
+                            <a href="#" class="btn rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 30px; height: 30px; background-color: #1a8754;">
+                                <i class="bi bi-arrow-up-right" style="font-size: 0.8rem;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="bg-white rounded-4 overflow-hidden h-100 d-flex flex-column shadow-sm">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600&auto=format&fit=crop" class="w-100 object-fit-cover" alt="Lunch" style="height: 220px;">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-white text-dark rounded-pill px-3 py-1 shadow-sm fw-bold" style="font-size: 0.7rem;">Lunch</span>
+                        </div>
+                        <div class="position-absolute bottom-0 end-0 m-3">
+                            <span class="badge text-white rounded-pill px-2 py-1" style="background-color: rgba(0,0,0,0.6); font-size: 0.7rem;">
+                                <i class="bi bi-fire text-warning"></i> 2,000 kcal / din
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <h5 class="fw-bold mb-2" style="color: #d1e7dd;">2000 Calorie Din — Kya Khayein?</h5>
+                        <p class="text-secondary small mb-4 lh-base flex-grow-1">
+                            2000 calories ka matlab bhook nahi. Ek full din ka simple desi plan — nashta, lunch, snack aur dinner, sab hisaab ke saath.
+                        </p>
+                        
+                        <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="bg-warning bg-opacity-25 text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.7rem;">
+                                    BA
+                                </div>
+                                <div class="text-secondary lh-sm" style="font-size: 0.7rem;">
+                                    <i class="bi bi-calendar3"></i> 25 Nov 2025 <span class="mx-1">•</span> 7 min read
+                                </div>
+                            </div>
+                            <a href="#" class="btn rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 30px; height: 30px; background-color: #1a8754;">
+                                <i class="bi bi-arrow-up-right" style="font-size: 0.8rem;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="bg-white rounded-4 overflow-hidden h-100 d-flex flex-column shadow-sm">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600&auto=format&fit=crop" class="w-100 object-fit-cover" alt="Protein" style="height: 220px;">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-white text-dark rounded-pill px-3 py-1 shadow-sm fw-bold" style="font-size: 0.7rem;">Protein</span>
+                        </div>
+                        <div class="position-absolute bottom-0 end-0 m-3">
+                            <span class="badge text-white rounded-pill px-2 py-1" style="background-color: rgba(0,0,0,0.6); font-size: 0.7rem;">
+                                <i class="bi bi-fire text-warning"></i> 28g protein / meal
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <h5 class="fw-bold mb-2" style="color: #d1e7dd;">Protein Without Meat — 7 Desi Options</h5>
+                        <p class="text-secondary small mb-4 lh-base flex-grow-1">
+                            Gosht ke baghair bhi protein poora ho sakta hai. Daal, chana, dahi aur anday — sasti, desi aur roz ki cheezain.
+                        </p>
+                        
+                        <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="bg-warning bg-opacity-25 text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.7rem;">
+                                    AK
+                                </div>
+                                <div class="text-secondary lh-sm" style="font-size: 0.7rem;">
+                                    <i class="bi bi-calendar3"></i> 21 Nov 2025 <span class="mx-1">•</span> 6 min read
+                                </div>
+                            </div>
+                            <a href="#" class="btn rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 30px; height: 30px; background-color: #1a8754;">
+                                <i class="bi bi-arrow-up-right" style="font-size: 0.8rem;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="bg-white rounded-4 overflow-hidden h-100 d-flex flex-column shadow-sm">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?q=80&w=600&auto=format&fit=crop" class="w-100 object-fit-cover" alt="Nashta" style="height: 220px;">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-white text-dark rounded-pill px-3 py-1 shadow-sm fw-bold" style="font-size: 0.7rem;">Nashta</span>
+                        </div>
+                        <div class="position-absolute bottom-0 end-0 m-3">
+                            <span class="badge text-white rounded-pill px-2 py-1" style="background-color: rgba(0,0,0,0.6); font-size: 0.7rem;">
+                                <i class="bi bi-fire text-warning"></i> 240 kcal
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <h5 class="fw-bold mb-2" style="color: #d1e7dd;">Green Smoothie jo Bacha bhi Pee Lein</h5>
+                        <p class="text-secondary small mb-4 lh-base flex-grow-1">
+                            Palak ka taste chhupana ek art hai. Kela, aam aur dahi ke sath — bache khud maang kar peeyein ge.
+                        </p>
+                        
+                        <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="bg-warning bg-opacity-25 text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.7rem;">
+                                    MS
+                                </div>
+                                <div class="text-secondary lh-sm" style="font-size: 0.7rem;">
+                                    <i class="bi bi-calendar3"></i> 18 Nov 2025 <span class="mx-1">•</span> 4 min read
+                                </div>
+                            </div>
+                            <a href="#" class="btn rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 30px; height: 30px; background-color: #1a8754;">
+                                <i class="bi bi-arrow-up-right" style="font-size: 0.8rem;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="bg-white rounded-4 overflow-hidden h-100 d-flex flex-column shadow-sm">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600&auto=format&fit=crop" class="w-100 object-fit-cover" alt="Weight Loss" style="height: 220px;">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-white text-dark rounded-pill px-3 py-1 shadow-sm fw-bold" style="font-size: 0.7rem;">Weight Loss</span>
+                        </div>
+                        <div class="position-absolute bottom-0 end-0 m-3">
+                            <span class="badge text-white rounded-pill px-2 py-1" style="background-color: rgba(0,0,0,0.6); font-size: 0.7rem;">
+                                <i class="bi bi-fire text-warning"></i> 420 kcal / meal
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <h5 class="fw-bold mb-2" style="color: #d1e7dd;">Weight Loss mein Roti Chhorai ya Kam Karai?</h5>
+                        <p class="text-secondary small mb-4 lh-base flex-grow-1">
+                            Roti dushman nahi, portion hai. Roti chhoray baghair bhi wazan kam ho sakta hai — agar plate aur routine sahi ho.
+                        </p>
+                        
+                        <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="bg-warning bg-opacity-25 text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.7rem;">
+                                    BA
+                                </div>
+                                <div class="text-secondary lh-sm" style="font-size: 0.7rem;">
+                                    <i class="bi bi-calendar3"></i> 14 Nov 2025 <span class="mx-1">•</span> 6 min read
+                                </div>
+                            </div>
+                            <a href="#" class="btn rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 30px; height: 30px; background-color: #1a8754;">
+                                <i class="bi bi-arrow-up-right" style="font-size: 0.8rem;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="bg-white rounded-4 overflow-hidden h-100 d-flex flex-column shadow-sm">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1517673400267-0251440c45dc?q=80&w=600&auto=format&fit=crop" class="w-100 object-fit-cover" alt="Desi Tips" style="height: 220px;">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-white text-dark rounded-pill px-3 py-1 shadow-sm fw-bold" style="font-size: 0.7rem;">Desi Tips</span>
+                        </div>
+                        <div class="position-absolute bottom-0 end-0 m-3">
+                            <span class="badge text-white rounded-pill px-2 py-1" style="background-color: rgba(0,0,0,0.6); font-size: 0.7rem;">
+                                <i class="bi bi-fire text-warning"></i> Save 350 kcal / meal
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <h5 class="fw-bold mb-2" style="color: #d1e7dd;">Ghar ka Khana vs Bahar ka Khana</h5>
+                        <p class="text-secondary small mb-4 lh-base flex-grow-1">
+                            Bahar ka khana sifr mehnga nahi, asar namak, tel aur cheeni se bharpor hota hai. Ghar ka khana kyun jeet-ta hai — aur kab bahar khana theek hai.
+                        </p>
+                        
+                        <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="bg-warning bg-opacity-25 text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.7rem;">
+                                    AK
+                                </div>
+                                <div class="text-secondary lh-sm" style="font-size: 0.7rem;">
+                                    <i class="bi bi-calendar3"></i> 10 Nov 2025 <span class="mx-1">•</span> 5 min read
+                                </div>
+                            </div>
+                            <a href="#" class="btn rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 30px; height: 30px; background-color: #1a8754;">
+                                <i class="bi bi-arrow-up-right" style="font-size: 0.8rem;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+      <section class="container py-5">
+        
+        <!-- ================= POPULAR THIS WEEK ================= -->
+        <div class="bg-white rounded-4 p-4 p-md-5 mb-4 shadow-sm">
+            <!-- Header -->
+            <div class="d-flex align-items-center gap-2 mb-4">
+                <i class="bi bi-graph-up-arrow text-success fs-5"></i>
+                <h5 class="fw-bold mb-0 text-white" style="text-shadow: 0 0 1px #000;">Popular This Week</h5> <!-- Using text-shadow for visibility on white -->
+                <span class="badge rounded-pill px-2 py-1 text-dark fw-bold" style="background-color: #fbb034; font-size: 0.65rem;">TOP 3</span>
+            </div>
+
+            <div class="row g-4">
+                <!-- Item 1 -->
+                <div class="col-md-4">
+                    <div class="d-flex gap-3">
+                        <span class="fw-bold opacity-25" style="font-size: 2.5rem; color: #f05a28; line-height: 1;">1</span>
+                        <div>
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="text-success fw-bold text-uppercase" style="font-size: 0.65rem;">Weight Loss</span>
+                                <span class="text-secondary opacity-50" style="font-size: 0.65rem;">•</span>
+                                <span class="text-secondary" style="font-size: 0.65rem;">6 min read</span>
+                            </div>
+                            <h6 class="fw-bold mb-1 text-secondary opacity-75">Weight Loss mein Roti Chhorai ya Kam Karai?</h6>
+                            <p class="text-secondary opacity-50 mb-0" style="font-size: 0.75rem;">Bilal Ahmed • 420 kcal / meal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="col-md-4">
+                    <div class="d-flex gap-3">
+                        <span class="fw-bold opacity-25" style="font-size: 2.5rem; color: #fbb034; line-height: 1;">2</span>
+                        <div>
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="text-success fw-bold text-uppercase" style="font-size: 0.65rem;">Nashta</span>
+                                <span class="text-secondary opacity-50" style="font-size: 0.65rem;">•</span>
+                                <span class="text-secondary" style="font-size: 0.65rem;">5 min read</span>
+                            </div>
+                            <h6 class="fw-bold mb-1 text-secondary opacity-75">Desi Nashta Healthy Kaise Banayein</h6>
+                            <p class="text-secondary opacity-50 mb-0" style="font-size: 0.75rem;">Mahnoor S. • 380 kcal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="col-md-4">
+                    <div class="d-flex gap-3">
+                        <span class="fw-bold opacity-25" style="font-size: 2.5rem; color: #fbb034; line-height: 1;">3</span>
+                        <div>
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="text-success fw-bold text-uppercase" style="font-size: 0.65rem;">Protein</span>
+                                <span class="text-secondary opacity-50" style="font-size: 0.65rem;">•</span>
+                                <span class="text-secondary" style="font-size: 0.65rem;">6 min read</span>
+                            </div>
+                            <h6 class="fw-bold mb-1 text-secondary opacity-75">Protein Without Meat — 7 Desi Options</h6>
+                            <p class="text-secondary opacity-50 mb-0" style="font-size: 0.75rem;">Ayesha Khan • 28 g protein / meal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= NEWSLETTER BOX ================= -->
+        <div class="rounded-4 p-4 p-md-5 mb-5" style="background-color: #0f2e22; border: 1px solid rgba(255,255,255,0.05);">
+            <div class="row align-items-center g-4">
+                <!-- Left Text -->
+                <div class="col-lg-6">
+                    <div class="d-inline-flex align-items-center rounded-pill px-3 py-1 mb-3" style="background-color: rgba(251,176,52,0.1);">
+                        <i class="bi bi-envelope text-warning me-2" style="font-size: 0.8rem;"></i>
+                        <span class="fw-bold text-warning text-uppercase" style="font-size: 0.7rem; letter-spacing: 1px;">Weekly Healthy Tips • Free!</span>
+                    </div>
+                    
+                    <h2 class="display-6 fw-bold text-white mb-3 font-serif" style="line-height: 1.2;">
+                        Har haftay, ek naya healthy idea — seedha inbox mein.
+                    </h2>
+                    
+                    <p class="text-white opacity-50 mb-0 lh-base pe-lg-4">
+                        No spam, no mushkil diet. Sirf desi, sasti aur tasty tips jo asal zindagi mein kaam aayein.
+                    </p>
+                </div>
+
+                <!-- Right Form -->
+                <div class="col-lg-6">
+                    <div class="bg-white rounded-4 p-4 shadow-sm">
+                        <label class="form-label fw-bold text-secondary opacity-50 small mb-2">Email Address</label>
+                        
+                        <!-- Input Group with Button inside -->
+                        <div class="position-relative mb-3">
+                            <input type="email" class="form-control form-control-lg rounded-pill bg-dark text-white border-0 py-3 ps-4 pe-5" placeholder="aapka@email.com">
+                            <button class="btn text-dark fw-bold rounded-pill position-absolute top-50 end-0 translate-middle-y me-1 px-4 py-2" style="background-color: #fbb034;">
+                                Subscribe
+                            </button>
+                        </div>
+                        
+                        <p class="text-secondary small mb-0 opacity-75">
+                            Kabhi bhi unsubscribe kar saktay hain. Aap ke email sirf tips ke liye save hota hai.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= BOTTOM FOOTER ================= -->
+        <div class="pt-4 pb-2 border-top border-secondary border-opacity-25 ">
+            <div class="row g-4 mb-5 mt-2">
+                
+                <!-- Brand -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <i class="bi bi-leaf text-success fs-3"></i>
+                        <span class="fs-4 fw-bold  font-serif">NutriPlan</span>
+                    </div>
+                    <p class=" opacity-50 small mb-1">Desi khana, smart planning aur asaan zubaan.</p>
+                    <p class=" opacity-50 small">Healthy rehna kisi saza ka naam nahi.</p>
+                </div>
+
+                <!-- Explore -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class=" fw-bold mb-3">Explore</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="#" class=" opacity-50 text-decoration-none small hover-opacity-100">Home</a></li>
+                        <li><a href="#" class=" opacity-50 text-decoration-none small">Blog</a></li>
+                        <li><a href="#" class=" opacity-50 text-decoration-none small">Weekly Tips</a></li>
+                        <li><a href="#" class=" opacity-50 text-decoration-none small">Meal Builder</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div class="col-lg-5 col-md-6">
+                    <h6 class=" fw-bold mb-3">Categories</h6>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="#" class="btn btn-sm  rounded-pill px-3 py-1 fw-medium" style="background-color: rgba(255,255,255,0.1); font-size: 0.75rem;">Nashta</a>
+                        <a href="#" class="btn btn-sm  rounded-pill px-3 py-1 fw-medium" style="background-color: rgba(255,255,255,0.1); font-size: 0.75rem;">Lunch</a>
+                        <a href="#" class="btn btn-sm  rounded-pill px-3 py-1 fw-medium" style="background-color: rgba(255,255,255,0.1); font-size: 0.75rem;">Weight Loss</a>
+                        <a href="#" class="btn btn-sm  rounded-pill px-3 py-1 fw-medium" style="background-color: rgba(255,255,255,0.1); font-size: 0.75rem;">Protein</a>
+                        <a href="#" class="btn btn-sm  rounded-pill px-3 py-1 fw-medium" style="background-color: rgba(255,255,255,0.1); font-size: 0.75rem;">Desi Tips</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="text-center pt-3 border-top border-secondary border-opacity-25">
+                <p class=" opacity-25 small mb-0">
+                    All images AI-generated original — no copyright issue • © 2025 NutriPlan • Healthy khana, khush zindagi
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
